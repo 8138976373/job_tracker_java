@@ -1,8 +1,8 @@
 package com.bala.jobtracker.entities;
 
-import com.bala.jobtracker.model.ApplicationStatus;
-import com.bala.jobtracker.model.JobApplication;
-import com.bala.jobtracker.model.JobApplicationDraft;
+import com.bala.jobtracker.model.jobapplication.ApplicationStatus;
+import com.bala.jobtracker.model.jobapplication.JobApplication;
+import com.bala.jobtracker.model.jobapplication.JobApplicationDraft;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;

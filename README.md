@@ -22,9 +22,16 @@ com.bala.jobtracker
 ├── controller       # HTTP endpoints and DTOs
 ├── service          # Service contracts
 ├── service_impl     # Business logic
-├── repository       # Repository contracts and persistence adapters
+├── repository/      # Persistence, grouped by feature
+│   ├── auth/
+│   ├── jobapplication/
+│   └── profile/
+├── security          # Password and token contracts
 ├── entities         # JPA entities
-├── model            # Application models
+├── model/           # Models grouped by feature
+│   ├── auth/
+│   ├── jobapplication/
+│   └── profile/
 ├── configuration    # Spring and security configuration
 └── infrastructure   # JWT and password implementations
 ```

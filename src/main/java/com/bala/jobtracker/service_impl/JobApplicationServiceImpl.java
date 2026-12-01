@@ -1,12 +1,13 @@
 package com.bala.jobtracker.service_impl;
 
+import com.bala.jobtracker.service.JobApplicationNotFoundException;
 import com.bala.jobtracker.service.JobApplicationService;
-import com.bala.jobtracker.model.ApplicationPage;
-import com.bala.jobtracker.model.ApplicationSummary;
-import com.bala.jobtracker.model.ApplicationStatus;
-import com.bala.jobtracker.model.JobApplication;
-import com.bala.jobtracker.model.JobApplicationDraft;
-import com.bala.jobtracker.repository.JobApplicationStore;
+import com.bala.jobtracker.model.jobapplication.ApplicationPage;
+import com.bala.jobtracker.model.jobapplication.ApplicationSummary;
+import com.bala.jobtracker.model.jobapplication.ApplicationStatus;
+import com.bala.jobtracker.model.jobapplication.JobApplication;
+import com.bala.jobtracker.model.jobapplication.JobApplicationDraft;
+import com.bala.jobtracker.repository.jobapplication.JobApplicationStore;
 import java.util.UUID;
 
 public class JobApplicationServiceImpl implements JobApplicationService {

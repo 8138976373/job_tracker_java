@@ -1,6 +1,6 @@
 package com.bala.jobtracker.controller.jobapplication;
 
-import com.bala.jobtracker.model.ApplicationPage;
+import com.bala.jobtracker.model.jobapplication.ApplicationPage;
 import java.util.List;
 
 public record PageResponse<T>(List<T> items, int page, int size, long totalItems, int totalPages) {

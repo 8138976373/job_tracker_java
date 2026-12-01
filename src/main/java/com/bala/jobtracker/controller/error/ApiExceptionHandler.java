@@ -1,9 +1,9 @@
 package com.bala.jobtracker.controller.error;
 
-import com.bala.jobtracker.service_impl.AccountEmailTakenException;
-import com.bala.jobtracker.service_impl.InvalidCredentialsException;
-import com.bala.jobtracker.service_impl.JobApplicationNotFoundException;
-import com.bala.jobtracker.service_impl.StaleApplicationException;
+import com.bala.jobtracker.service.AccountEmailTakenException;
+import com.bala.jobtracker.service.InvalidCredentialsException;
+import com.bala.jobtracker.service.JobApplicationNotFoundException;
+import com.bala.jobtracker.service.StaleApplicationException;
 import jakarta.validation.ConstraintViolationException;
 import java.net.URI;
 import java.util.Map;

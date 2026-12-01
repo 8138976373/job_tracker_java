@@ -1,8 +1,8 @@
 package com.bala.jobtracker.service_impl;
 
 import com.bala.jobtracker.service.CareerProfileService;
-import com.bala.jobtracker.model.CareerProfile;
-import com.bala.jobtracker.repository.CareerProfileStore;
+import com.bala.jobtracker.model.profile.CareerProfile;
+import com.bala.jobtracker.repository.profile.CareerProfileStore;
 import java.util.UUID;
 import org.springframework.stereotype.Service;
 

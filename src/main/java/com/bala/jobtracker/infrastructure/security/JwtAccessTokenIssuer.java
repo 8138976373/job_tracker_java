@@ -1,8 +1,8 @@
 package com.bala.jobtracker.infrastructure.security;
 
-import com.bala.jobtracker.model.AccessTokenGrant;
-import com.bala.jobtracker.model.UserAccount;
-import com.bala.jobtracker.repository.AccessTokenIssuer;
+import com.bala.jobtracker.model.auth.AccessTokenGrant;
+import com.bala.jobtracker.model.auth.UserAccount;
+import com.bala.jobtracker.security.AccessTokenIssuer;
 import java.time.Clock;
 import java.time.Duration;
 import java.time.Instant;

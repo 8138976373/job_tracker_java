@@ -1,7 +1,7 @@
 package com.bala.jobtracker.controller.jobapplication;
 
 import com.bala.jobtracker.service.JobApplicationService;
-import com.bala.jobtracker.model.ApplicationStatus;
+import com.bala.jobtracker.model.jobapplication.ApplicationStatus;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.Min;

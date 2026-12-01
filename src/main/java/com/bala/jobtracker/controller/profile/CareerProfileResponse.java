@@ -1,6 +1,6 @@
 package com.bala.jobtracker.controller.profile;
 
-import com.bala.jobtracker.model.CareerProfile;
+import com.bala.jobtracker.model.profile.CareerProfile;
 import java.time.LocalDate;
 import java.util.List;
 

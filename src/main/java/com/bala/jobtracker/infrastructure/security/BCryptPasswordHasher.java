@@ -1,6 +1,6 @@
 package com.bala.jobtracker.infrastructure.security;
 
-import com.bala.jobtracker.repository.PasswordHasher;
+import com.bala.jobtracker.security.PasswordHasher;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Component;

@@ -1,6 +1,6 @@
 package com.bala.jobtracker.service;
 
-import com.bala.jobtracker.model.CareerProfile;
+import com.bala.jobtracker.model.profile.CareerProfile;
 import java.util.UUID;
 
 public interface CareerProfileService {

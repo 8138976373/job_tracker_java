@@ -1,7 +1,7 @@
 package com.bala.jobtracker.controller.jobapplication;
 
-import com.bala.jobtracker.model.ApplicationStatus;
-import com.bala.jobtracker.model.JobApplication;
+import com.bala.jobtracker.model.jobapplication.ApplicationStatus;
+import com.bala.jobtracker.model.jobapplication.JobApplication;
 import java.time.Instant;
 import java.time.LocalDate;
 import java.util.UUID;

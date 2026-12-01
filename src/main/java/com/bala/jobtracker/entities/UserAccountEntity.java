@@ -1,6 +1,6 @@
 package com.bala.jobtracker.entities;
 
-import com.bala.jobtracker.model.UserAccount;
+import com.bala.jobtracker.model.auth.UserAccount;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;

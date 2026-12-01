@@ -1,14 +1,16 @@
 package com.bala.jobtracker.service_impl;
 
+import com.bala.jobtracker.service.AccountEmailTakenException;
 import com.bala.jobtracker.service.AuthenticationService;
-import com.bala.jobtracker.model.AccessTokenGrant;
-import com.bala.jobtracker.model.AuthenticatedAccount;
-import com.bala.jobtracker.model.RefreshTokenGrant;
-import com.bala.jobtracker.model.UserAccount;
-import com.bala.jobtracker.repository.AccessTokenIssuer;
-import com.bala.jobtracker.repository.AccountStore;
-import com.bala.jobtracker.repository.PasswordHasher;
-import com.bala.jobtracker.repository.RefreshTokenStore;
+import com.bala.jobtracker.service.InvalidCredentialsException;
+import com.bala.jobtracker.model.auth.AccessTokenGrant;
+import com.bala.jobtracker.model.auth.AuthenticatedAccount;
+import com.bala.jobtracker.model.auth.RefreshTokenGrant;
+import com.bala.jobtracker.model.auth.UserAccount;
+import com.bala.jobtracker.security.AccessTokenIssuer;
+import com.bala.jobtracker.repository.auth.AccountStore;
+import com.bala.jobtracker.security.PasswordHasher;
+import com.bala.jobtracker.repository.auth.RefreshTokenStore;
 import java.time.Clock;
 import java.time.Duration;
 import java.time.Instant;

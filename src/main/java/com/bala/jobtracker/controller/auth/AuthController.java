@@ -1,7 +1,7 @@
 package com.bala.jobtracker.controller.auth;
 
 import com.bala.jobtracker.service.AuthenticationService;
-import com.bala.jobtracker.model.AuthenticatedAccount;
+import com.bala.jobtracker.model.auth.AuthenticatedAccount;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.PostMapping;

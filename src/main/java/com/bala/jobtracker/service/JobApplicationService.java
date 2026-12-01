@@ -1,10 +1,10 @@
 package com.bala.jobtracker.service;
 
-import com.bala.jobtracker.model.ApplicationPage;
-import com.bala.jobtracker.model.ApplicationSummary;
-import com.bala.jobtracker.model.ApplicationStatus;
-import com.bala.jobtracker.model.JobApplication;
-import com.bala.jobtracker.model.JobApplicationDraft;
+import com.bala.jobtracker.model.jobapplication.ApplicationPage;
+import com.bala.jobtracker.model.jobapplication.ApplicationSummary;
+import com.bala.jobtracker.model.jobapplication.ApplicationStatus;
+import com.bala.jobtracker.model.jobapplication.JobApplication;
+import com.bala.jobtracker.model.jobapplication.JobApplicationDraft;
 import java.util.UUID;
 
 public interface JobApplicationService {
