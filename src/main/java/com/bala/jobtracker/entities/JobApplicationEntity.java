@@ -34,7 +34,7 @@ public class JobApplicationEntity {
 
     protected JobApplicationEntity() { }
 
-    static JobApplicationEntity create(UUID ownerId, JobApplicationDraft draft, Instant now) {
+    public static JobApplicationEntity create(UUID ownerId, JobApplicationDraft draft, Instant now) {
         var entity = new JobApplicationEntity();
         entity.id = UUID.randomUUID();
         entity.ownerId = ownerId;
@@ -44,7 +44,7 @@ public class JobApplicationEntity {
         return entity;
     }
 
-    void apply(JobApplicationDraft draft) {
+    public void apply(JobApplicationDraft draft) {
         dateApplied = draft.dateApplied();
         position = draft.position().trim();
         company = draft.company().trim();
@@ -56,12 +56,12 @@ public class JobApplicationEntity {
         notes = draft.notes() == null ? "" : draft.notes().trim();
     }
 
-    void setUpdatedAt(Instant value) { updatedAt = value; }
+    public void setUpdatedAt(Instant value) { updatedAt = value; }
 
-    JobApplication toDomain() {
+    public JobApplication toDomain() {
         return new JobApplication(id, ownerId, dateApplied, position, company, location, experience, portal, jobLink, status, notes, createdAt, updatedAt, version);
     }
 
-    UUID ownerId() { return ownerId; }
-    long version() { return version; }
+    public UUID ownerId() { return ownerId; }
+    public long version() { return version; }
 }

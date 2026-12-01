@@ -18,7 +18,7 @@ public class UserAccountEntity {
 
     protected UserAccountEntity() { }
 
-    static UserAccountEntity create(String email, String passwordHash) {
+    public static UserAccountEntity create(String email, String passwordHash) {
         var entity = new UserAccountEntity();
         entity.id = UUID.randomUUID();
         entity.email = email;
@@ -27,5 +27,5 @@ public class UserAccountEntity {
         return entity;
     }
 
-    UserAccount toDomain() { return new UserAccount(id, email, passwordHash, createdAt); }
+    public UserAccount toDomain() { return new UserAccount(id, email, passwordHash, createdAt); }
 }

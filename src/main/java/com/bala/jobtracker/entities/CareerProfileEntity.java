@@ -35,7 +35,7 @@ public class CareerProfileEntity {
 
     protected CareerProfileEntity() { }
 
-    static CareerProfileEntity from(CareerProfile profile) {
+    public static CareerProfileEntity from(CareerProfile profile) {
         var entity = new CareerProfileEntity();
         entity.ownerId = profile.ownerId();
         entity.position = profile.position();
@@ -51,7 +51,7 @@ public class CareerProfileEntity {
         return entity;
     }
 
-    CareerProfile toDomain() {
+    public CareerProfile toDomain() {
         return new CareerProfile(ownerId, position, company, companyDetails, currentCtc,
                 expectedCtc, experienceYears, experienceStartDate, experienceDetails,
                 currentLocation, expectedLocations);

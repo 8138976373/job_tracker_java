@@ -23,7 +23,7 @@ public class RefreshTokenEntity {
 
     protected RefreshTokenEntity() { }
 
-    static RefreshTokenEntity create(UUID accountId, String tokenHash, Instant expiresAt) {
+    public static RefreshTokenEntity create(UUID accountId, String tokenHash, Instant expiresAt) {
         var entity = new RefreshTokenEntity();
         entity.id = UUID.randomUUID();
         entity.accountId = accountId;
@@ -32,8 +32,8 @@ public class RefreshTokenEntity {
         return entity;
     }
 
-    UUID accountId() { return accountId; }
-    Instant expiresAt() { return expiresAt; }
-    boolean isUsableAt(Instant now) { return revokedAt == null && expiresAt.isAfter(now); }
-    void revokeAt(Instant now) { revokedAt = now; }
+    public UUID accountId() { return accountId; }
+    public Instant expiresAt() { return expiresAt; }
+    public boolean isUsableAt(Instant now) { return revokedAt == null && expiresAt.isAfter(now); }
+    public void revokeAt(Instant now) { revokedAt = now; }
 }
